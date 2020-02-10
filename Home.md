@@ -1,1 +1,1 @@
-Welcome to the wsCVuy wiki!
+Aquí encontrarás información sobre la instalación y ejecución de este código
